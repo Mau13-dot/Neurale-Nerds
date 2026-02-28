@@ -235,14 +235,14 @@ ondemand/
 .cache/
 
 # Datasets
- /data/**
+/data/**
 datasets/
 dataset/
 pcam_data*/
 cache/
 tmp/
 temp/
-data/raw/
+data/raw/*
 
 # Large archives / binaries
 *.tar
@@ -303,8 +303,6 @@ Thumbs.db
 .vscode/
 
 # --- DVC: keep metadata in root /data/ even though data itself is ignored ---
-!/data/
-!/data/**/
 !/data/**/*.dvc
 !/data/**/.gitignore
 
