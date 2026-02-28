@@ -242,6 +242,7 @@ pcam_data*/
 cache/
 tmp/
 temp/
+data/raw
 
 # Large archives / binaries
 *.tar

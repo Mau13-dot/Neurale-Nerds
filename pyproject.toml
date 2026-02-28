@@ -31,18 +31,6 @@ dependencies = [
     "pytest==8.4.2",                 
     "ruff==0.14.14",                 
     "pre-commit==4.3.0",             
-    "dvc==3.66.1",                   
+    "dvc[gdrive]"                
 ]
 
-[tool.ruff]
-exclude = [".git", "__pycache__", "venv"]
-line-length = 88
-indent-width = 4
-
-[tool.ruff.lint]
-select = ["E", "F", "I", "B"]
-ignore = ["E501", "B905", "E741"]
-
-[tool.ruff.format]
-quote-style = "double"
-indent-style = "space"
